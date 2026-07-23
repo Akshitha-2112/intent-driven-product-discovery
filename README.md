@@ -1,70 +1,155 @@
-# Getting Started with Create React App
+# Intent-Driven Product Discovery Using Natural Language Processing
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Overview
 
-## Available Scripts
+Intent-Driven Product Discovery is an AI-powered e-commerce application that enables users to search for products using natural language instead of traditional keyword-based searches. The system analyzes user intent using Natural Language Processing (NLP) and recommends relevant products along with complementary suggestions to enhance the shopping experience.
 
-In the project directory, you can run:
+This project was also published as an IEEE research paper at the **IEEE International Conference on Emerging Computing and Intelligent Technologies (ICECIT), 2026**.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Intent-based product search using Natural Language Processing
+- Voice-enabled search functionality
+- AI-powered complementary product recommendations
+- Personalized product suggestions
+- Search history management
+- Responsive and user-friendly interface
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Tech Stack
 
-### `npm run build`
+### Frontend
+- React.js
+- HTML5
+- CSS3
+- JavaScript
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Backend
+- Python
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### APIs & AI
+- RapidAPI (Product Data)
+- Groq API / OpenAI API (AI Recommendations)
+- Web Speech API (Voice Search)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Project Architecture
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+User Query (Text/Voice)
+        │
+        ▼
+ React Frontend
+        │
+        ▼
+ Flask Backend
+        │
+        ▼
+ Intent Detection using NLP
+        │
+        ▼
+ RapidAPI Product Search
+        │
+        ▼
+ AI Recommendation Engine
+       
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Folder Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```
+intent-driven-product-discovery/
+│
+├── frontend/
+├── backend/
+├── prisma/
+├── public/
+├── src/
+├── README.md
+├── package.json
+├── requirements.txt
+└── .gitignore
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## Installation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Clone the repository
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+git clone https://github.com/YOUR_USERNAME/intent-driven-product-discovery.git
+```
 
-### Code Splitting
+### Frontend Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+cd frontend
+npm install
+npm start
+```
 
-### Analyzing the Bundle Size
+### Backend Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+cd backend
+pip install -r requirements.txt
+python server.py
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Environment Variables
 
-### Advanced Configuration
+Create a `.env` file inside the backend folder and add:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```
+GROQ_API_KEY=your_api_key
+RAPIDAPI_KEY=your_api_key
+OPENAI_API_KEY=your_api_key
+MONGODB_URI=your_connection_string
+```
 
-### Deployment
+**Do not commit your `.env` file to GitHub.**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## How It Works
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. User enters a product requirement through text or voice.
+2. The backend processes the query using NLP to identify the user's intent.
+3. Relevant products are fetched using RapidAPI.
+4. AI generates complementary product recommendations.
+5. Results are displayed through the React frontend.
+6. User searches are stored in MongoDB for history management.
+
+---
+
+## Future Enhancements
+
+- Multi-language support
+- Image-based product search
+- Personalized user accounts
+- Advanced recommendation algorithms
+- Real-time price comparison
+
+---
+
+## Publication
+
+**Intent-Driven Product Discovery Using Natural Language Processing**
+
+Published at the **IEEE International Conference on Emerging Computing and Intelligent Technologies (ICECIT), 2026**.
+
+---
+
+## Author
+
+**Akshitha Gannoju**
+
+GitHub: https://github.com/Akshitha-2112
+
